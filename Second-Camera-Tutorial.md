@@ -1,5 +1,3 @@
-# VRLegs Second Camera Tutorial
-
 ## Getting Started
 
 ### Accessing the Camera
