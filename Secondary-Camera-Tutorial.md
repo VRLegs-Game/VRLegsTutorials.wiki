@@ -2,7 +2,7 @@
 
 ### Accessing the Camera
 
-- On the PC version, you can open the secondary camera through UI settings panel.
+- In the PC version, the secondary camera can be activated via the UI settings panel.
 ![image](https://github.com/VRLegs-Game/VRLegsTutorials/assets/155418273/1f29333c-da5c-4285-98de-252a6d1b59df)
 
 ## Three Camera Modes
